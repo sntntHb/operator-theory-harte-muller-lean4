@@ -1,5 +1,8 @@
 # FORM-20500: Formal Resolution of Open Problems in Operator Theory
 
+[![unsolved-science PR #4885](https://img.shields.io/badge/unsolved--science-PR%20%234885-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4885)
+[![Lean 4 v4.36.0](https://img.shields.io/badge/Lean%204-v4.36.0%20(Init--only)-brightgreen)](MullerUniversalMIsometry.lean)
+
 This repository contains complete, loophole-free, machine-checked Lean 4 (`v4.36.0`, `Init`-only) resolutions of **three named open problems** (Questions 7, 8, and 11) from:
 
 - **Source paper**: T. Bermúdez, M. González, and J. Pello, *"Several Open Problems in Operator Theory"*, *Extracta Mathematicae*, Vol. 28, No. 2 (2013), pp. 149–156 (OpenAlex `W2403455819`; Diamond Open Access via University of Extremadura `https://dehesa.unex.es/bitstream/10662/10273/4/2605-5686_28_2_149.pdf`).
