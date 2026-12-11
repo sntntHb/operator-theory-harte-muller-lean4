@@ -1,0 +1,16 @@
+{
+  "title": "FORM-20500: Formal Resolution of Open Problems in Operator Theory",
+  "description": "Lean 4 (v4.36.0) resolution of Harte Questions 7 & 8 and Muller Question 11 (universal m-isometries) from Bermudez-Gonzalez-Pello (Extracta Math. 2013)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}
